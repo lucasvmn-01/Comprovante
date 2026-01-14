@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Comprovante Pro",
+  "description": "Gere recibos e comprovantes profissionais em PDF. Preencha manualmente ou use a IA do Gemini para extrair dados de textos informais.",
+  "requestFramePermissions": []
+}
